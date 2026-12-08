@@ -1,3 +1,4 @@
+01. VARIABLES
 use ; or not, it doesn't matter much in JS
 
 console.log() - prints the argument
@@ -11,3 +12,19 @@ variables can also be defined without the use of const/let/var but doing so is n
 prefer not to use 'var' because of issues in block scope and functional scope
 
 console.table([x,y,z,...]) - prints values of multiple variables in a tabular form
+
+02. DATA TYPES
+
+"use strict"; - treats all the JS code as newer version
+
+we are using NODE.js not browser, so "alert" doesn't work here
+
+number => till 2 to power 53
+bigint 
+string => ""
+boolean => true/false
+null => standalone value, and it is considered as object in type; while other data types are types of their own
+undefined => when values are not defined
+symbol => unique
+
+object
