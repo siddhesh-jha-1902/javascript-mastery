@@ -28,3 +28,10 @@ undefined => when values are not defined
 symbol => unique
 
 object
+
+03. CONVERSION OF DATA AND CONVERSION OPERATIONS !!
+"33" => 33
+"33abc" => NaN
+true/false <=> 1/0
+"" => false
+"xyz" => true
