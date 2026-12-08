@@ -1,0 +1,13 @@
+use ; or not, it doesn't matter much in JS
+
+console.log() - prints the argument
+
+var, let, const - assigns a value to the defined variable
+
+const implies the value can't be changed further...but the values of variables defined by let/var can get over-written
+
+variables can also be defined without the use of const/let/var but doing so is not a good practice
+
+prefer not to use 'var' because of issues in block scope and functional scope
+
+console.table([x,y,z,...]) - prints values of multiple variables in a tabular form
