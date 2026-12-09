@@ -35,3 +35,13 @@ object
 true/false <=> 1/0
 "" => false
 "xyz" => true
+
+04. OPERATIONS ON CONVERSIONS
+for console.log(DT1 + DT2), the + operator works from left to right, and its behaviour depends on the data types of the operands being added.
+
+eg:
+  -> "1" + 2 + 2 will give 122, as the first operation involves a string, so string concatenation happens. The result is also a string, so the next number gets appended to it
+  -> 1 + 2 + "2" will give 32, as the first operation involves two numbers, so they get added. But when the string on the right gets encountered, it gets appended to their sum
+
+  x++ this retruns x and then increments x
+  ++x this first increments x and then returns it
