@@ -1,9 +1,9 @@
 01. VARIABLES
-use ; or not, it doesn't matter much in JS
+use ; or not, it doesn't matter much in JS; but if the next line is IIFE (Immediately Invoked Function Expression), do use a ;
 
 console.log() - prints the argument
 
-var, let, const - assigns a value to the defined variable
+var, let, const - assigns a value to the defined variable / declares variables
 
 const implies the value can't be changed further...but the values of variables defined by let/var can get over-written
 
@@ -15,7 +15,7 @@ console.table([x,y,z,...]) - prints values of multiple variables in a tabular fo
 
 02. DATA TYPES
 
-"use strict"; - treats all the JS code as newer version
+"use strict"; - treats all the JS code as newer version, write this at the first line of the file so that people know
 
 we are using NODE.js not browser, so "alert" doesn't work here
 
