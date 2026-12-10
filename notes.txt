@@ -45,3 +45,21 @@ eg:
 
   x++ this retruns x and then increments x
   ++x this first increments x and then returns it
+
+  05. COMPARISONS
+data is compared using comparison operators (> , < , >= , <=) and equality operator (==) and strict equality operator (===)
+
+the comparison operators usually convert the data type whenever possible 
+  eg: console.log("2" >= 2) give true as the string "2" is converted into the number 2
+the equality operator also works in the same manner
+
+special cases:
+
+- null : the comparison operator converts the null data type into 0, a number
+         but the equality operator doesn't convert null into anything
+
+- undefined : no comparison based on undefined is true, 
+              EXCEPT FOR null == undefined, this is always true
+
+- strict equality : the strict equality strictly checks the data type and data value for the comparison.
+                      eg: console.log("2" === 2); gives false as the data type is different
