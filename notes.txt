@@ -63,3 +63,10 @@ special cases:
 
 - strict equality : the strict equality strictly checks the data type and data value for the comparison.
                       eg: console.log("2" === 2); gives false as the data type is different
+
+06. DATA TYPES SUMMARY
+ PRIMITIVE DATA TYPES
+=> have 7 types: string, number, boolean, null, undefined, symbol, bigint
+
+  REFERENCE DATA TYPE (NON-PRIMITIVE DATA TYPES)
+=> arrays, objects,functions
