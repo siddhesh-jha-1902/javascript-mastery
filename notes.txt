@@ -70,3 +70,45 @@ special cases:
 
   REFERENCE DATA TYPE (NON-PRIMITIVE DATA TYPES)
 => arrays, objects,functions
+
+07. STACK AND HEAP MEMORY 
+Stack Memory is used by primitive data types
+Heap Memory is used by non-primitive data types
+
+stack memory gives a copy of the defined data
+  eg: b = a -> value of a is now in b
+      so if we change the value of b, the value of a stays unchanged
+
+heap memory gives a reference of the original value
+  eg: d = c -> value of c is now in d
+      so if we change the value of d, the value of c also changes as they both are using same reference memory
+
+illustration:
+           STACK                                      HEAP
+  +------------------+                 +------------------------------+
+  |     userTwo      |                 |                              |
+  +------------------+                 |                              |
+           \                           |                              |
+            \                          |                              |
+             \                         |                              |
+              \                        |                              |
+               \                       |      {                       |
+                \--------------------->|       email: "user@gmail.com"|
+                                       |       upi: "user@upi"        |
+  +------------------+                 |      }                       |
+  |     userOne      | --------------->|                              |
+  +------------------+                 |                              |
+                                       |                              |
+  +------------------+                 |                              |
+  |  myYoutubename   |                 |                              |
+  +------------------+                 |                              |
+                                       |                              |
+  +------------------+                 |                              |
+  |   anothername    |                 |                              |
+  +------------------+                 |                              |
+                                       |                              |
+  +------------------+                 +------------------------------+
+  |  myYoutubename   |
+  +------------------+
+
+        Stack                                      Heap
